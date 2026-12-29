@@ -52,6 +52,11 @@ Export the design report as one HTML file with every map, target result, the AP 
 - **Runs anywhere:** open it in Chrome or Edge with nothing to install. Projects save in the browser and as project files.
 - **Data with sources:** AP figures from vendor data sheets, country rules from wireless-regdb, and slab and material losses from ITU-R P.1238 and published measurements.
 
+## Contributors
+
+- **[Umer Mohammed](https://github.com/umer-mohammed4509)**: owner. Idea, product direction, features and testing.
+- **[Claude](https://claude.ai)** (Anthropic): code, research and documentation, working with Umer.
+
 ## Get access
 
 The planner is shared by invitation. [Open an access request](https://github.com/umer-mohammed4509/wi-map-generator-showcase/issues/new?template=request-access.yml) with your GitHub username and what you'd like to do with it.
