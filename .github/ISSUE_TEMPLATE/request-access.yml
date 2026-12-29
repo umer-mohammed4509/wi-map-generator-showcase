@@ -1,0 +1,37 @@
+name: Request access to Wi-Map generator
+description: Ask for an invite to the private Wi-Map generator repository.
+title: "Access request: "
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in Wi-Map generator. The planner lives in a private repository.
+        Fill this in and I'll reply here. If approved, you'll get a GitHub invitation by email.
+  - type: input
+    id: github
+    attributes:
+      label: Your GitHub username
+      description: The invite is sent to this account.
+      placeholder: octocat
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Name and role or company (optional)
+      placeholder: e.g. Wireless engineer at Example Networks
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you like to do with it?
+      description: For example, plan a site, compare it with the tool you use now, review the code, or discuss a licence.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I understand the planner is shared for evaluation and my own design work only, and I won't redistribute it.
+          required: true
